@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780">
+  <title>FLG-22: HOTL Green-Lane Auto-Clear vs. Exception-Only HITL &amp; Irreducible Judgment</title>
+  <desc>Track-by-Track Routing Split Across 6,000 Requests | Backed by 5,136 Rollback Snapshots and 12,017 Verified SHA-256 Lineage Rows. Shows green-lane auto-clear rates and exception-only human review splits by track.</desc>
   <rect x="0" y="0" width="1180" height="780" fill="#FFFFFF"/>
   <rect x="16" y="16" width="1148" height="748" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 

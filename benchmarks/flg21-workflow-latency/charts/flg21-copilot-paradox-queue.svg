@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="720" viewBox="0 0 1160 720">
+  <title>FLG-21: Active Work vs. Human Queue Wait &amp; The Empirical Copilot Paradox</title>
+  <desc>Why Standalone Employee Copilots Still Leave 95.80% Human Wait Time and Degrade Multi-Role RFP Cycle Time by +22.5%. Breaks active work, queueing, off-hours, and batch wait shares down for the three operating models, with the O4 copilot-paradox deep dive.</desc>
   <rect x="0" y="0" width="1160" height="720" fill="#FFFFFF"/>
   <rect x="16" y="16" width="1128" height="688" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 

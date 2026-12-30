@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="740" viewBox="0 0 1160 740">
+  <title>FLG-23: 36-Month Organizational Memory Retention Curves (n=4,800 Lifecycles)</title>
+  <desc>Synthetic Reproducible Longitudinal Simulation (seed=2026123023) | Solid = All Cohorts (15%/25%/35% Turnover), Dashed = 35% High-Churn Cohort. Context fidelity retention over 36 months for the three memory architectures.</desc>
   <rect x="0" y="0" width="1160" height="740" fill="#FFFFFF"/>
   <rect x="16" y="16" width="1128" height="708" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 

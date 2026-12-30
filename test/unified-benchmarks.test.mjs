@@ -83,6 +83,25 @@ test('U05: All 9 Pure-EN SVG charts parse cleanly via Python xml.etree.ElementTr
   ]);
 });
 
+test('U11: All 9 SVG charts carry accessible <title> and <desc> metadata', () => {
+  const svgs = [
+    'benchmarks/flg21-workflow-latency/charts/flg21-cycle-time-compression.svg',
+    'benchmarks/flg21-workflow-latency/charts/flg21-copilot-paradox-queue.svg',
+    'benchmarks/flg21-workflow-latency/charts/flg21-handoff-loss-and-span.svg',
+    'benchmarks/flg22-approval-collapse/charts/flg22-tier-depth-collapse.svg',
+    'benchmarks/flg22-approval-collapse/charts/flg22-rubber-stamp-and-span.svg',
+    'benchmarks/flg22-approval-collapse/charts/flg22-green-lane-vs-exception-hitl.svg',
+    'benchmarks/flg23-memory-decay/charts/flg23-memory-retention-36m.svg',
+    'benchmarks/flg23-memory-decay/charts/flg23-turnover-ramp-and-stall.svg',
+    'benchmarks/flg23-memory-decay/charts/flg23-track-continuity-and-tacit-boundary.svg'
+  ];
+  for (const rel of svgs) {
+    const t = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    assert.ok(/<title>[^<]+<\/title>/.test(t), `Missing <title> in ${rel}`);
+    assert.ok(/<desc>[^<]+<\/desc>/.test(t), `Missing <desc> in ${rel}`);
+  }
+});
+
 test('U06: Strict Pure-EN standalone repository — ZERO CJK characters in any file', () => {
   for (const file of walkFiles(ROOT)) {
     if (file.endsWith('.jsonl')) continue;

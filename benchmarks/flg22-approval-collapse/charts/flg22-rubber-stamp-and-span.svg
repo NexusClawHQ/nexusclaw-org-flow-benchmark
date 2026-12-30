@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="748" viewBox="0 0 1180 748">
+  <title>FLG-22: Manager Inbox Fatigue, Rubber-Stamping Error &amp; Effective Span-of-Control</title>
+  <desc>Why the 1.35x Copilot Draft Surge Amplifies Approval Errors to 17.42% (27.27% at Tier 5) While HOTL Exception Governance Expands Span to 3.80x. Plots inbox volume, rubber-stamp error rates by tier, and effective span of control.</desc>
   <rect x="0" y="0" width="1180" height="748" fill="#FFFFFF"/>
   <rect x="16" y="16" width="1148" height="716" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 

@@ -42,6 +42,10 @@ function esc(s) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 }
+function chartA11y(title, desc) {
+  return `<title>${esc(title)}</title>\n  <desc>${esc(desc)}</desc>`;
+}
+
 
 const C = {
   bg: '#FFFFFF',
@@ -194,6 +198,7 @@ function buildCycleTimeCompressionSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-21: End-to-End Organizational Workflow Cycle Time Compression (O1-O5)`, `5,000 Deterministic Multi-Department Workflows (seed=2026122911) | Synthetic Discrete-Event Queueing Benchmark (All Human Pools Strictly Stable). Compares median and p95 cycle hours and compression multipliers for Human Relay, Individual Copilot Silo, and the NexusClaw AI-Native Org OS across tracks O1-O5.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
@@ -385,6 +390,7 @@ function buildCopilotParadoxSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-21: Active Work vs. Human Queue Wait & The Empirical Copilot Paradox`, `Why Standalone Employee Copilots Still Leave 95.80% Human Wait Time and Degrade Multi-Role RFP Cycle Time by +22.5%. Breaks active work, queueing, off-hours, and batch wait shares down for the three operating models, with the O4 copilot-paradox deep dive.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
@@ -550,6 +556,7 @@ function buildHandoffLossAndSpanSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-21: Cross-Role Context Loss, Manager Span & Irreducible Human-Judgment Boundaries`, `Shared SQLite Business-Object Lineage (23,752 Verified SHA-256 Events) with 100% Compliance on Escalated Human Decisions. Shows cross-role context loss percentages, effective manager span of control, and the irreducible human-judgment audit panel.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 

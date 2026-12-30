@@ -40,6 +40,10 @@ function esc(s) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 }
+function chartA11y(title, desc) {
+  return `<title>${esc(title)}</title>\n  <desc>${esc(desc)}</desc>`;
+}
+
 
 const C = {
   bg: '#FFFFFF',
@@ -204,6 +208,7 @@ function buildMemoryRetention36mSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-23: 36-Month Organizational Memory Retention Curves (n=4,800 Lifecycles)`, `Synthetic Reproducible Longitudinal Simulation (seed=2026123023) | Solid = All Cohorts (15%/25%/35% Turnover), Dashed = 35% High-Churn Cohort. Context fidelity retention over 36 months for the three memory architectures.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
@@ -372,6 +377,7 @@ function buildTurnoverRampAndStallSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-23: Handover Stall Hours & New-Hire Ramp Across 15% / 25% / 35% Turnover`, `Strict Monotonic Degradation Verified Across All 3 Cohorts (9,589 Simulated Turnover Handover Events Over 36 Months). Compares handover stall hours and new-hire ramp-to-full-productivity across the three churn cohorts.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
@@ -530,6 +536,7 @@ function buildTrackContinuityAndTacitSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-23: Track Continuity (M1-M4) & Honest Tacit Human-Relationship Boundary`, `72 Business Objects (Nouns) and 26 Role-Bound Digital Employees (Verbs) | 100% Mandatory Human Warming on All 499 Tacit Accounts. Shows M1-M4 track continuity and the tacit human-relationship boundary panel.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
