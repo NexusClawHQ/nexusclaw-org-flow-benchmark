@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <rect x="0" y="0" width="1180" height="760" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1148" height="728" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="42" y="52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">FLG-22: Multi-Tier Approval Queue Collapse Across 1 / 2 / 3 / 5 Serial Tiers</text>
+  <text x="42" y="75" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">6,000 Deterministic Approval Requests x 3 Operating Models = 18,000 Runs (seed=2026123022) | Synthetic Reproducible Queueing Benchmark</text>
+
+  <!-- Legend -->
+  <rect x="42" y="94" width="14" height="14" rx="3" fill="#DC2626"/>
+  <text x="62" y="105" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Traditional Serial OA (Weaver/Seeyon-Style)</text>
+  <rect x="356" y="94" width="14" height="14" rx="3" fill="#D97706"/>
+  <text x="376" y="105" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">IM + Personal Copilot Surge (1.35x Volume into Same Pools)</text>
+  <rect x="758" y="94" width="14" height="14" rx="3" fill="#0F766E"/>
+  <text x="778" y="105" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">NexusClaw HOTL Green-Lane + Exception-Only HITL</text>
+
+  <!-- Y-axis label -->
+  <text x="26" y="277" text-anchor="middle" transform="rotate(-90 26 277)" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Median Approval Lead Time (Hours)</text>
+
+  
+    <line x1="86" y1="410.0" x2="1130" y2="410.0" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray=""/>
+    <text x="76" y="414.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">0h</text>
+    <line x1="86" y1="372.0" x2="1130" y2="372.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="376.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">50h</text>
+    <line x1="86" y1="334.0" x2="1130" y2="334.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="338.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">100h</text>
+    <line x1="86" y1="296.0" x2="1130" y2="296.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="300.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">150h</text>
+    <line x1="86" y1="258.0" x2="1130" y2="258.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="262.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">200h</text>
+    <line x1="86" y1="220.0" x2="1130" y2="220.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="224.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">250h</text>
+    <line x1="86" y1="182.0" x2="1130" y2="182.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="186.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">300h</text>
+    <line x1="86" y1="144.0" x2="1130" y2="144.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="76" y="148.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">350h</text>
+  
+      <rect x="117.4" y="390.9" width="42" height="19.1" rx="4" fill="#DC2626"/>
+      <text x="138.4" y="384.9" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#DC2626">25.2h</text>
+      <rect x="169.4" y="373.3" width="42" height="36.7" rx="4" fill="#D97706"/>
+      <text x="190.4" y="367.3" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706">48.4h</text>
+      <rect x="221.4" y="406.0" width="42" height="4.0" rx="4" fill="#0F766E"/>
+      <text x="242.4" y="400.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E">0.16h</text>
+    <text x="190.4" y="430" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">1-Tier Chain</text>
+    <text x="190.4" y="446" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">L1 Lead Only (n=1,365)</text>
+      <rect x="326.2" y="358.1" width="42" height="51.9" rx="4" fill="#DC2626"/>
+      <text x="347.2" y="352.1" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#DC2626">68.3h</text>
+      <rect x="378.2" y="315.3" width="42" height="94.7" rx="4" fill="#D97706"/>
+      <text x="399.2" y="309.3" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706">124.6h</text>
+      <rect x="430.2" y="406.0" width="42" height="4.0" rx="4" fill="#0F766E"/>
+      <text x="451.2" y="400.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E">0.16h</text>
+    <text x="399.2" y="430" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">2-Tier Chain</text>
+    <text x="399.2" y="446" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">L1 -&gt; L2 Dept Mgr (n=1,727)</text>
+      <rect x="535.0" y="321.1" width="42" height="88.9" rx="4" fill="#DC2626"/>
+      <text x="556.0" y="315.1" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#DC2626">117.0h</text>
+      <rect x="587.0" y="276.6" width="42" height="133.4" rx="4" fill="#D97706"/>
+      <text x="608.0" y="270.6" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706">175.5h</text>
+      <rect x="639.0" y="406.0" width="42" height="4.0" rx="4" fill="#0F766E"/>
+      <text x="660.0" y="400.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E">0.17h</text>
+    <text x="608.0" y="430" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">3-Tier Chain</text>
+    <text x="608.0" y="446" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">L1 -&gt; L2 -&gt; Finance (n=1,665)</text>
+      <rect x="743.8" y="266.0" width="42" height="144.0" rx="4" fill="#DC2626"/>
+      <text x="764.8" y="260.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#DC2626">189.4h</text>
+      <rect x="795.8" y="170.2" width="42" height="239.8" rx="4" fill="#D97706"/>
+      <text x="816.8" y="164.2" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706">315.5h</text>
+      <rect x="847.8" y="406.0" width="42" height="4.0" rx="4" fill="#0F766E"/>
+      <text x="868.8" y="400.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E">0.17h</text>
+      <rect x="726.8" y="146" width="180" height="22" rx="11" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+      <text x="816.8" y="161" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">7.52x Serial / +66.5% Surge</text>
+    <text x="816.8" y="430" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">5-Tier Chain</text>
+    <text x="816.8" y="446" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">L1 -&gt; L2 -&gt; Fin -&gt; Leg -&gt; VP (n=1,243)</text>
+      <rect x="929.2" y="134" width="192.8" height="322" rx="8" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+      <rect x="952.6" y="346.0" width="42" height="64.0" rx="4" fill="#DC2626"/>
+      <text x="973.6" y="340.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#DC2626">84.2h</text>
+      <rect x="1004.6" y="301.4" width="42" height="108.6" rx="4" fill="#D97706"/>
+      <text x="1025.6" y="295.4" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706">142.8h</text>
+      <rect x="1056.6" y="406.0" width="42" height="4.0" rx="4" fill="#0F766E"/>
+      <text x="1077.6" y="400.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F766E">0.16h</text>
+    <text x="1025.6" y="430" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">OVERALL (6,000)</text>
+    <text x="1025.6" y="446" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">All 5 Tracks x 4 Depths</text>
+  
+    <rect x="40" y="482" width="1100" height="32" rx="6" fill="#1E293B"/>
+    <text x="54" y="503" text-anchor="start" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Approval Depth / Scope</text>
+    <text x="430" y="503" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Serial OA Med / Mean / P95</text>
+    <text x="678" y="503" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">IM+Copilot Med / Mean / P95</text>
+    <text x="912" y="503" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">NexusClaw Med / Mean / P95</text>
+    <text x="1126" y="503" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Mean Cut vs OA / Surge</text>
+    <rect x="40" y="514" width="1100" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+    <text x="54" y="535" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">1-Tier Chain</text>
+    <text x="430" y="535" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#DC2626">25.18h / 34.25h / 86.5h</text>
+    <text x="678" y="535" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#D97706">48.35h / 58.67h / 96.2h</text>
+    <text x="912" y="535" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">0.16h / 1.43h / 5.3h</text>
+    <text x="1126" y="535" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">-95.83% / -97.56%</text>
+    <rect x="40" y="548" width="1100" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.7"/>
+    <text x="54" y="569" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">2-Tier Chain</text>
+    <text x="430" y="569" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#DC2626">68.32h / 69.55h / 116.6h</text>
+    <text x="678" y="569" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#D97706">124.61h / 115.61h / 145.4h</text>
+    <text x="912" y="569" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">0.16h / 2.68h / 21.0h</text>
+    <text x="1126" y="569" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">-96.15% / -97.69%</text>
+    <rect x="40" y="582" width="1100" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+    <text x="54" y="603" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">3-Tier Chain</text>
+    <text x="430" y="603" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#DC2626">117.02h / 104.57h / 146.4h</text>
+    <text x="678" y="603" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#D97706">175.51h / 173.51h / 236.9h</text>
+    <text x="912" y="603" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">0.17h / 3.98h / 22.9h</text>
+    <text x="1126" y="603" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">-96.20% / -97.71%</text>
+    <rect x="40" y="616" width="1100" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.7"/>
+    <text x="54" y="637" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">5-Tier Chain</text>
+    <text x="430" y="637" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#DC2626">189.44h / 182.26h / 258.2h</text>
+    <text x="678" y="637" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#D97706">315.49h / 294.76h / 355.6h</text>
+    <text x="912" y="637" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">0.17h / 5.10h / 23.8h</text>
+    <text x="1126" y="637" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">-97.20% / -98.27%</text>
+    <rect x="40" y="650" width="1100" height="34" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="0.7"/>
+    <text x="54" y="671" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">OVERALL (6,000)</text>
+    <text x="430" y="671" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#DC2626">84.18h / 94.59h / 213.2h</text>
+    <text x="678" y="671" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#D97706">142.83h / 155.84h / 335.8h</text>
+    <text x="912" y="671" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">0.16h / 3.25h / 21.8h</text>
+    <text x="1126" y="671" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">-96.56% / -97.91%</text>
+
+  <text x="42" y="722" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">Note: NexusClaw clears 85.60% of requests via 24x7 HOTL Green-Lane in 9.34 min median (0.16h); mean lead time (1.43h-5.10h) and P95 (21.83h overall) honestly retain business-hours human exception review.</text>
+</svg>

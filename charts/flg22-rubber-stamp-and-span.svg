@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="748" viewBox="0 0 1180 748">
+  <rect x="0" y="0" width="1180" height="748" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1148" height="716" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="42" y="52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">FLG-22: Manager Inbox Fatigue, Rubber-Stamping Error &amp; Effective Span-of-Control</text>
+  <text x="42" y="75" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">Why 1.35x Copilot Draft Surges Amplify Approval Errors to 17.42% (27.27% at Tier 5) While HOTL Exception Governance Expands Span to 3.80x</text>
+
+  <!-- Left Panel -->
+  <rect x="40" y="96" width="610" height="540" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="60" y="124" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Rubber-Stamping Error Rate % by Tier Depth (1 / 2 / 3 / 5)</text>
+  <text x="60" y="142" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748B">Bystander diffusion + inbox overload escalate undetected defect escapes on deeper chains</text>
+
+  <rect x="60" y="152" width="11" height="11" rx="2" fill="#DC2626"/>
+  <text x="76" y="162" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#475569">Traditional Serial OA</text>
+  <rect x="214" y="152" width="11" height="11" rx="2" fill="#D97706"/>
+  <text x="230" y="162" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#475569">IM + Copilot Surge (1.35x)</text>
+  <rect x="396" y="152" width="11" height="11" rx="2" fill="#0F766E"/>
+  <text x="412" y="162" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#475569">NexusClaw HOTL Org-OS</text>
+
+  
+    <line x1="98" y1="446.0" x2="626" y2="446.0" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray=""/>
+    <text x="90" y="450.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">0%</text>
+    <line x1="98" y1="401.7" x2="626" y2="401.7" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="90" y="405.7" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">5%</text>
+    <line x1="98" y1="357.3" x2="626" y2="357.3" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="90" y="361.3" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">10%</text>
+    <line x1="98" y1="313.0" x2="626" y2="313.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="90" y="317.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">15%</text>
+    <line x1="98" y1="268.7" x2="626" y2="268.7" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="90" y="272.7" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">20%</text>
+    <line x1="98" y1="224.3" x2="626" y2="224.3" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="90" y="228.3" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">25%</text>
+    <line x1="98" y1="180.0" x2="626" y2="180.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="90" y="184.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">30%</text>
+  
+      <rect x="109.8" y="372.0" width="24" height="74.0" rx="3" fill="#DC2626"/>
+      <text x="121.8" y="367.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">8.3%</text>
+      <rect x="138.8" y="340.8" width="24" height="105.2" rx="3" fill="#D97706"/>
+      <text x="150.8" y="335.8" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D97706">11.9%</text>
+      <rect x="167.8" y="440.8" width="24" height="5.2" rx="3" fill="#0F766E"/>
+      <text x="179.8" y="435.8" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F766E">0.6%</text>
+    <text x="150.8" y="464" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">1-Tier</text>
+      <rect x="215.4" y="371.1" width="24" height="74.9" rx="3" fill="#DC2626"/>
+      <text x="227.4" y="366.1" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">8.4%</text>
+      <rect x="244.4" y="326.4" width="24" height="119.6" rx="3" fill="#D97706"/>
+      <text x="256.4" y="321.4" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D97706">13.5%</text>
+      <rect x="273.4" y="442.0" width="24" height="4.0" rx="3" fill="#0F766E"/>
+      <text x="285.4" y="437.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F766E">0.3%</text>
+    <text x="256.4" y="464" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">2-Tier</text>
+      <rect x="321.0" y="340.0" width="24" height="106.0" rx="3" fill="#DC2626"/>
+      <text x="333.0" y="335.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">11.9%</text>
+      <rect x="350.0" y="280.4" width="24" height="165.6" rx="3" fill="#D97706"/>
+      <text x="362.0" y="275.4" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D97706">18.7%</text>
+      <rect x="379.0" y="442.0" width="24" height="4.0" rx="3" fill="#0F766E"/>
+      <text x="391.0" y="437.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F766E">0.4%</text>
+    <text x="362.0" y="464" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">3-Tier</text>
+      <rect x="426.6" y="314.8" width="24" height="131.2" rx="3" fill="#DC2626"/>
+      <text x="438.6" y="309.8" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">14.8%</text>
+      <rect x="455.6" y="204.2" width="24" height="241.8" rx="3" fill="#D97706"/>
+      <text x="467.6" y="199.2" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D97706">27.3%</text>
+      <rect x="484.6" y="442.0" width="24" height="4.0" rx="3" fill="#0F766E"/>
+      <text x="496.6" y="437.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F766E">0.3%</text>
+    <text x="467.6" y="464" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">5-Tier</text>
+      <rect x="532.2" y="350.9" width="24" height="95.1" rx="3" fill="#DC2626"/>
+      <text x="544.2" y="345.9" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#DC2626">10.7%</text>
+      <rect x="561.2" y="291.5" width="24" height="154.5" rx="3" fill="#D97706"/>
+      <text x="573.2" y="286.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D97706">17.4%</text>
+      <rect x="590.2" y="442.0" width="24" height="4.0" rx="3" fill="#0F766E"/>
+      <text x="602.2" y="437.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0F766E">0.4%</text>
+    <text x="573.2" y="464" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">OVERALL</text>
+
+  <line x1="60" y1="490" x2="630" y2="490" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="60" y="508" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Mean Concurrent Inbox Backlog at Review &amp; Fatigued Sign-Off Share</text>
+  
+    <text x="60" y="530" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Traditional Serial OA</text>
+    <rect x="240" y="519" width="121.3" height="14" rx="3" fill="#DC2626"/>
+    <text x="369.3" y="530" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626">4.62 items | 31.8% fatigued</text>
+    <text x="60" y="566" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">IM + Copilot Surge (1.35x)</text>
+    <rect x="240" y="555" width="182.2" height="14" rx="3" fill="#D97706"/>
+    <text x="430.2" y="566" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">6.94 items | 52.1% fatigued</text>
+    <text x="60" y="602" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">NexusClaw HOTL Org-OS</text>
+    <rect x="240" y="591" width="5.0" height="14" rx="3" fill="#0F766E"/>
+    <text x="253.0" y="602" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F766E">0.13 items | 2.4% fatigued</text>
+
+  <!-- Right Panel -->
+  <rect x="674" y="96" width="466" height="540" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="696" y="124" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Conservative Effective Manager Span-of-Control</text>
+  <text x="696" y="142" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#64748B">Reserves a fixed 20% irreducible human leadership &amp; coaching floor</text>
+  
+    <text x="696" y="158" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">IM + Copilot Surge (1.35x)</text>
+    <rect x="696" y="166" width="51.0" height="20" rx="4" fill="#D97706"/>
+    <text x="755.0" y="181" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#D97706">0.68x</text>
+    <text x="696" y="201" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">Span shrinks -32% from surge + verbose packets</text>
+    <text x="696" y="222" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Traditional Serial OA (Baseline)</text>
+    <rect x="696" y="230" width="75.0" height="20" rx="4" fill="#DC2626"/>
+    <text x="779.0" y="245" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#DC2626">1.00x</text>
+    <text x="696" y="265" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">Baseline span (2671.5 approvals / 1k requests)</text>
+    <text x="696" y="286" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">NexusClaw HOTL Org-OS</text>
+    <rect x="696" y="294" width="285.0" height="20" rx="4" fill="#0F766E"/>
+    <text x="989.0" y="309" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F766E">3.80x</text>
+    <text x="696" y="329" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#64748B">Conservative 20% leadership floor (raw 12.68x)</text>
+  <line x1="694" y1="348" x2="1120" y2="348" stroke="#CBD5E1" stroke-width="1"/>
+  
+    <rect x="692" y="362" width="430" height="58" rx="8" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="706" y="383" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Manager Sign-Offs / 1,000 Requests</text>
+    <text x="1108" y="390" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#0F766E">146.8</text>
+    <text x="706" y="405" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#475569">Down from 2671.5 OA / 3606.5 Copilot (-94.50%)</text>
+    <rect x="692" y="428" width="430" height="58" rx="8" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="706" y="449" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Manager Approval Hours Saved</text>
+    <text x="1108" y="456" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#2563EB">92.11%</text>
+    <text x="706" y="471" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#475569">Active review hrs/1k cut 719.6h -&gt; 56.8h (Copilot: 1143.3h)</text>
+    <rect x="692" y="494" width="430" height="58" rx="8" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="706" y="515" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Rubber-Stamping Error Reduction</text>
+    <text x="1108" y="522" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#4F46E5">0.42%</text>
+    <text x="706" y="537" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#475569">Down from 10.72% Serial OA &amp; 17.42% IM+Copilot Surge</text>
+    <rect x="692" y="560" width="430" height="58" rx="8" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="706" y="581" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">5-Tier Span Expansion (Deepest Chains)</text>
+    <text x="1108" y="588" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="800" fill="#0F766E">3.99x</text>
+    <text x="706" y="603" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#475569">Tier-5 error drops 27.3% -&gt; 0.32% | T5 mean lead -97.20%</text>
+
+  <!-- Bottom Stability & Verification Banner -->
+  <rect x="40" y="654" width="1100" height="58" rx="8" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="58" y="678" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F766E">Strictly Stable Queueing Verified Across All 18 Manager Pools (max rho &lt; 0.95):</text>
+  <text x="58" y="698" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">Serial OA max rho=0.5210 (l1_showroom_lead) | IM+Copilot Surge max rho=0.8402 (l1_territory_lead) | NexusClaw max rho=0.4576 (bu_general_manager)</text>
+</svg>

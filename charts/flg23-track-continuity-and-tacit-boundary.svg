@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="768" viewBox="0 0 1160 768">
+  <rect x="0" y="0" width="1160" height="768" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1128" height="736" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="42" y="52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">FLG-23: Track Continuity (M1-M4) &amp; Honest Tacit Human-Relationship Boundary</text>
+  <text x="42" y="75" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">72 Business Objects (Nouns) + 26 Role-Bound Digital Employees (Verbs) | 100% Mandatory Human Warming on All 499 Tacit Accounts</text>
+
+  <!-- Top-Left Track Continuity Card -->
+  <rect x="40" y="96" width="620" height="296" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="60" y="122" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">36-Month Context Fidelity by Enterprise Track (1,200 Lifecycles Each)</text>
+  <rect x="60" y="134" width="10" height="10" rx="2" fill="#DC2626"/>
+  <text x="75" y="143" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">IM Chat Silos</text>
+  <rect x="170" y="134" width="10" height="10" rx="2" fill="#D97706"/>
+  <text x="185" y="143" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">Legacy CRM Forms</text>
+  <rect x="308" y="134" width="10" height="10" rx="2" fill="#0F766E"/>
+  <text x="323" y="143" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">NexusClaw 72-Object Living Spine</text>
+  
+    <line x1="92" y1="340.0" x2="636" y2="340.0" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray=""/>
+    <text x="84" y="344.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">0%</text>
+    <line x1="92" y1="294.5" x2="636" y2="294.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="84" y="298.5" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">25%</text>
+    <line x1="92" y1="249.0" x2="636" y2="249.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="84" y="253.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">50%</text>
+    <line x1="92" y1="203.5" x2="636" y2="203.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="84" y="207.5" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">75%</text>
+    <line x1="92" y1="158.0" x2="636" y2="158.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="84" y="162.0" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#475569">100%</text>
+  
+      <rect x="112.0" y="304.0" width="28" height="36.0" rx="3" fill="#DC2626"/>
+      <text x="126.0" y="300.0" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#DC2626">19.8%</text>
+      <rect x="146.0" y="258.6" width="28" height="81.4" rx="3" fill="#D97706"/>
+      <text x="160.0" y="254.6" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#D97706">44.7%</text>
+      <rect x="180.0" y="167.4" width="28" height="172.6" rx="3" fill="#0F766E"/>
+      <text x="194.0" y="163.4" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0F766E">94.8%</text>
+    <text x="160.0" y="357" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">M1: Custom Home 36m</text>
+    <text x="160.0" y="371" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#BE123C">Tacit boundary: 10.6%</text>
+      <rect x="248.0" y="298.2" width="28" height="41.8" rx="3" fill="#DC2626"/>
+      <text x="262.0" y="294.2" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#DC2626">23.0%</text>
+      <rect x="282.0" y="252.8" width="28" height="87.2" rx="3" fill="#D97706"/>
+      <text x="296.0" y="248.8" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#D97706">47.9%</text>
+      <rect x="316.0" y="166.6" width="28" height="173.4" rx="3" fill="#0F766E"/>
+      <text x="330.0" y="162.6" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0F766E">95.3%</text>
+    <text x="296.0" y="357" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">M2: Medical Regional</text>
+    <text x="296.0" y="371" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#BE123C">Tacit boundary: 10.5%</text>
+      <rect x="384.0" y="299.7" width="28" height="40.3" rx="3" fill="#DC2626"/>
+      <text x="398.0" y="295.7" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#DC2626">22.1%</text>
+      <rect x="418.0" y="255.7" width="28" height="84.3" rx="3" fill="#D97706"/>
+      <text x="432.0" y="251.7" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#D97706">46.3%</text>
+      <rect x="452.0" y="166.6" width="28" height="173.4" rx="3" fill="#0F766E"/>
+      <text x="466.0" y="162.6" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0F766E">95.3%</text>
+    <text x="432.0" y="357" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">M3: Industrial Service</text>
+    <text x="432.0" y="371" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#BE123C">Tacit boundary: 9.9%</text>
+      <rect x="520.0" y="300.3" width="28" height="39.7" rx="3" fill="#DC2626"/>
+      <text x="534.0" y="296.3" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#DC2626">21.8%</text>
+      <rect x="554.0" y="253.6" width="28" height="86.4" rx="3" fill="#D97706"/>
+      <text x="568.0" y="249.6" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#D97706">47.5%</text>
+      <rect x="588.0" y="166.6" width="28" height="173.4" rx="3" fill="#0F766E"/>
+      <text x="602.0" y="162.6" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0F766E">95.3%</text>
+    <text x="568.0" y="357" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">M4: B2B Enterprise</text>
+    <text x="568.0" y="371" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#BE123C">Tacit boundary: 10.6%</text>
+
+  <!-- Top-Right KPI Stack -->
+  
+    <rect x="682" y="96" width="438" height="69" rx="8" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="698" y="119" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">36-Month Retained Context Fidelity</text>
+    <text x="1104" y="128" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F766E">95.17%</text>
+    <text x="698" y="145" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#475569">Structured: 96.02% vs CRM 46.61% &amp; IM 21.69%</text>
+    <rect x="682" y="171" width="438" height="69" rx="8" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="698" y="194" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Manual Logging Saved vs. Legacy CRM</text>
+    <text x="1104" y="203" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#2563EB">217.5h</text>
+    <text x="698" y="220" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#475569">Per rep/year (240.9h -&gt; 23.5h) | 120.6h saved vs IM</text>
+    <rect x="682" y="246" width="438" height="69" rx="8" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="698" y="269" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Est. Operational Leakage Reduction</text>
+    <text x="1104" y="278" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#4F46E5">-88.3%</text>
+    <text x="698" y="295" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#475569">vs IM Silos (-81.8% vs CRM) | Synthetic simulation estimate</text>
+    <rect x="682" y="321" width="438" height="69" rx="8" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="698" y="344" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">SQLite SHA-256 Lineage &amp; RBAC Trust</text>
+    <text x="1104" y="353" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F766E">34,789</text>
+    <text x="698" y="370" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#475569">Verified snapshots (0 broken) | 722 cross-scope probes blocked, 0 leaks</text>
+
+  <!-- Bottom Honest Tacit Relationship Boundary Panel -->
+  <rect x="40" y="414" width="1080" height="320" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="58" y="442" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Honest Irreducible Tacit Human-Relationship Boundary Audit: 499 of 4,800 Lifecycles (10.40%)</text>
+  <text x="58" y="462" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#475569">All 499 tacit accounts enforce mandatory human warm-introduction handoffs (100% compliance, 0 cold AI takeovers).</text>
+  <line x1="58" y1="476" x2="1102" y2="476" stroke="#CBD5E1" stroke-width="1"/>
+  
+    <text x="58" y="505" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Executive Sponsor Trust Bond (Exec. Sponsor)</text>
+    <rect x="398" y="492" width="184.8" height="18" rx="4" fill="#BE123C"/>
+    <text x="590.8" y="505" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#BE123C">132 (2.75%)</text>
+    <text x="720" y="505" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Warming: <tspan font-weight="700" fill="#0F766E">100%</tspan></text>
+    <text x="1102" y="505" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#0F172A">Struct 96.3% / Total <tspan font-weight="700" fill="#BE123C">88.6%</tspan> | Stall: 12.3h</text>
+    <text x="58" y="543" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Post-Escalation Emotional Goodwill (Cust. Care Dir.)</text>
+    <rect x="398" y="530" width="179.2" height="18" rx="4" fill="#BE123C"/>
+    <text x="585.2" y="543" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#BE123C">128 (2.67%)</text>
+    <text x="720" y="543" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Warming: <tspan font-weight="700" fill="#0F766E">100%</tspan></text>
+    <text x="1102" y="543" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#0F172A">Struct 95.8% / Total <tspan font-weight="700" fill="#BE123C">87.4%</tspan> | Stall: 12.2h</text>
+    <text x="58" y="581" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Stakeholder Committee Dynamics (Regional Dir.)</text>
+    <rect x="398" y="568" width="163.8" height="18" rx="4" fill="#BE123C"/>
+    <text x="569.8" y="581" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#BE123C">117 (2.44%)</text>
+    <text x="720" y="581" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Warming: <tspan font-weight="700" fill="#0F766E">100%</tspan></text>
+    <text x="1102" y="581" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#0F172A">Struct 95.9% / Total <tspan font-weight="700" fill="#BE123C">87.8%</tspan> | Stall: 12.0h</text>
+    <text x="58" y="619" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Family Aesthetic &amp; Lifestyle Nuance (Sr. Consultant)</text>
+    <rect x="398" y="606" width="86.8" height="18" rx="4" fill="#BE123C"/>
+    <text x="492.8" y="619" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#BE123C">62 (1.29%)</text>
+    <text x="720" y="619" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Warming: <tspan font-weight="700" fill="#0F766E">100%</tspan></text>
+    <text x="1102" y="619" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#0F172A">Struct 95.5% / Total <tspan font-weight="700" fill="#BE123C">86.7%</tspan> | Stall: 12.4h</text>
+    <text x="58" y="657" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Channel Partner Informal Loyalty (Channel VP)</text>
+    <rect x="398" y="644" width="84.0" height="18" rx="4" fill="#BE123C"/>
+    <text x="490.0" y="657" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#BE123C">60 (1.25%)</text>
+    <text x="720" y="657" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Warming: <tspan font-weight="700" fill="#0F766E">100%</tspan></text>
+    <text x="1102" y="657" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#0F172A">Struct 96.1% / Total <tspan font-weight="700" fill="#BE123C">88.0%</tspan> | Stall: 12.4h</text>
+
+  <rect x="58" y="690" width="1044" height="32" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="710" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" fill="#0F172A">Structured-only (4,301 / 89.60%): <tspan font-weight="700" fill="#0F766E">96.03% fidelity, 2.10h stall, 7.20d ramp</tspan> | Tacit boundary (499 / 10.40%): <tspan font-weight="700" fill="#BE123C">87.79% total (95.97% struct), 12.22h warm stall, 13.84d ramp</tspan>.</text>
+</svg>

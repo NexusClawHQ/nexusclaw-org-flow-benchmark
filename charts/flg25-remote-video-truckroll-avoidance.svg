@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <rect x="0" y="0" width="1180" height="760" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1148" height="728" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="42" y="52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">FLG-25: AI Remote Video After-Sales Truck-Roll Avoidance &amp; Partner Friction Reduction</text>
+  <text x="42" y="75" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#475569">C2 Remote Video Triage (n=2,250, Grounded in Custom Home &amp; Medical Field Topologies) + Partner Onboarding Friction Across 9,000 Cross-Org Flows</text>
+
+  <!-- Left Panel -->
+  <rect x="40" y="96" width="562" height="566" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="62" y="124" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">C2 After-Sales Resolution Mix (n=2,250 Tickets)</text>
+  <text x="62" y="142" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#64748B">OBJ-33 RemoteVideoTriageSession + Historical Hardware Batch vs Blind Truck-Rolls</text>
+
+  <rect x="62" y="158" width="12" height="12" rx="2" fill="#0F766E"/>
+  <text x="80" y="168" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Remote Video FTR</text>
+  <rect x="206" y="158" width="12" height="12" rx="2" fill="#2563EB"/>
+  <text x="224" y="168" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Single-Visit Physical Dispatch</text>
+  <rect x="408" y="158" width="12" height="12" rx="2" fill="#DC2626"/>
+  <text x="426" y="168" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Repeat Site-Visit Rework</text>
+
+  
+    <text x="62" y="214" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F172A">WeChat / Phone Relay</text>
+    <text x="580" y="214" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Truck-Rolls: 2,066 (91.82%) | Repeat Visits: 827</text>
+
+    <rect x="62" y="224" width="42.4" height="30" rx="4" fill="#0F766E"/>
+    
+
+    <rect x="104.4" y="224" width="285.2" height="30" fill="#2563EB"/>
+    <text x="247.0" y="243" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">55.1%</text>
+
+    <rect x="389.6" y="224" width="190.4" height="30" rx="4" fill="#DC2626"/>
+    <text x="484.8" y="243" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">36.8%</text>
+
+    <text x="62" y="269" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Remote FTR: 184 (8.18%) | Single-Visit Dispatch: 1,239 (55.07%) | Repeat Revisit: 827 (36.76%)</text>
+    <text x="62" y="298" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F172A">B2B Portal + Copilot</text>
+    <text x="580" y="298" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Truck-Rolls: 1,919 (85.29%) | Repeat Visits: 563</text>
+
+    <rect x="62" y="308" width="76.2" height="30" rx="4" fill="#0F766E"/>
+    <text x="100.1" y="327" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">14.7%</text>
+
+    <rect x="138.2" y="308" width="312.2" height="30" fill="#2563EB"/>
+    <text x="294.3" y="327" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">60.3%</text>
+
+    <rect x="450.4" y="308" width="129.6" height="30" rx="4" fill="#DC2626"/>
+    <text x="515.2" y="327" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">25.0%</text>
+
+    <text x="62" y="353" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Remote FTR: 331 (14.71%) | Single-Visit Dispatch: 1,356 (60.27%) | Repeat Revisit: 563 (25.02%)</text>
+    <text x="62" y="382" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#0F172A">NexusClaw AI Video Spine</text>
+    <text x="580" y="382" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#475569">Truck-Rolls: 767 (34.09%) | Repeat Visits: 29</text>
+
+    <rect x="62" y="392" width="341.4" height="30" rx="4" fill="#0F766E"/>
+    <text x="232.7" y="411" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">65.9%</text>
+
+    <rect x="403.4" y="392" width="169.9" height="30" fill="#2563EB"/>
+    <text x="488.4" y="411" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">32.8%</text>
+
+    <rect x="573.3" y="392" width="6.7" height="30" rx="4" fill="#DC2626"/>
+    
+
+    <text x="62" y="437" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#64748B">Remote FTR: 1,483 (65.91%) | Single-Visit Dispatch: 738 (32.80%) | Repeat Revisit: 29 (1.29%)</text>
+  <line x1="60" y1="456" x2="582" y2="456" stroke="#CBD5E1" stroke-width="1"/>
+  
+    <rect x="60" y="468" width="522" height="52" rx="8" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="74" y="488" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">C2 Remote Video First-Time Resolution</text>
+    <text x="568" y="495" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0F766E">65.91%</text>
+    <text x="74" y="507" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" fill="#475569">1,483 / 2,250 tickets (87.96% of 1,686 remote-solvable cohort)</text>
+    <rect x="60" y="528" width="522" height="52" rx="8" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="74" y="548" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Physical Technician Truck-Roll Avoidance</text>
+    <text x="568" y="555" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#2563EB">-62.88%</text>
+    <text x="74" y="567" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" fill="#475569">1,299 avoided vs Relay (2,066 -&amp;gt; 767); -60.03% vs Portal</text>
+    <rect x="60" y="588" width="522" height="52" rx="8" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="74" y="608" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">C2 Repeat Site-Visit Collapse (Pre-Packed Parts)</text>
+    <text x="568" y="615" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#4F46E5">-96.49%</text>
+    <text x="74" y="627" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.8" fill="#475569">Drops from 36.76% (827) &amp;amp; 25.02% Portal -&amp;gt; 1.29% (29)</text>
+
+  <!-- Right Panel -->
+  <rect x="620" y="96" width="520" height="566" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="642" y="124" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Partner Onboarding &amp; Handoff Friction Index (0-100)</text>
+  <text x="642" y="142" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" fill="#64748B">Lower is better; why external partners abandon rigid B2B portals (38.1%)</text>
+
+  <rect x="642" y="158" width="12" height="12" rx="2" fill="#DC2626"/>
+  <text x="660" y="168" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">WeChat/Phone Relay</text>
+  <rect x="798" y="158" width="12" height="12" rx="2" fill="#D97706"/>
+  <text x="816" y="168" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Portal + Copilot</text>
+  <rect x="934" y="158" width="12" height="12" rx="2" fill="#0F766E"/>
+  <text x="952" y="168" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">NexusClaw Object Spine</text>
+
+  
+    <text x="642" y="210" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Established Partner <tspan font-weight="400" fill="#64748B">(n=5,202)</tspan></text>
+    <text x="1118" y="210" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F766E">-80.28% friction</text>
+
+    <rect x="642" y="220" width="253.1" height="16" rx="3" fill="#DC2626"/>
+    <text x="903.1" y="232" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#DC2626">72.3 Relay</text>
+
+    <rect x="642" y="240" width="198.9" height="16" rx="3" fill="#D97706"/>
+    <text x="848.9" y="252" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D97706">56.8 Portal (28.0% abandon)</text>
+
+    <rect x="642" y="260" width="49.9" height="16" rx="3" fill="#0F766E"/>
+    <text x="699.9" y="272" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F766E">14.3 NexusClaw Object Spine</text>
+    <text x="642" y="306" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Newly Onboarded Partner <tspan font-weight="400" fill="#64748B">(n=2,448)</tspan></text>
+    <text x="1118" y="306" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F766E">-78.95% friction</text>
+
+    <rect x="642" y="316" width="304.2" height="16" rx="3" fill="#DC2626"/>
+    <text x="954.2" y="328" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#DC2626">86.9 Relay</text>
+
+    <rect x="642" y="336" width="262.7" height="16" rx="3" fill="#D97706"/>
+    <text x="912.7" y="348" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D97706">75.1 Portal (48.6% abandon)</text>
+
+    <rect x="642" y="356" width="64.0" height="16" rx="3" fill="#0F766E"/>
+    <text x="714.0" y="368" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F766E">18.3 NexusClaw Object Spine</text>
+    <text x="642" y="402" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Seasonal Contractor <tspan font-weight="400" fill="#64748B">(n=1,350)</tspan></text>
+    <text x="1118" y="402" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700" fill="#0F766E">-77.16% friction</text>
+
+    <rect x="642" y="412" width="324.6" height="16" rx="3" fill="#DC2626"/>
+    <text x="974.6" y="424" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#DC2626">92.7 Relay</text>
+
+    <rect x="642" y="432" width="292.7" height="16" rx="3" fill="#D97706"/>
+    <text x="942.7" y="444" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#D97706">83.6 Portal (57.7% abandon)</text>
+
+    <rect x="642" y="452" width="74.1" height="16" rx="3" fill="#0F766E"/>
+    <text x="724.1" y="464" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F766E">21.2 NexusClaw Object Spine</text>
+  <line x1="640" y1="456" x2="1120" y2="456" stroke="#CBD5E1" stroke-width="1"/>
+  
+    <rect x="640" y="468" width="480" height="52" rx="8" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="654" y="488" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Overall Partner Handoff Friction Reduction</text>
+    <text x="1106" y="495" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#0F766E">-79.33%</text>
+    <text x="654" y="507" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#475569">Index cut 79.34 Relay / 65.81 Portal -&amp;gt; 16.40 NexusClaw (0% portal abandonment)</text>
+    <rect x="640" y="528" width="480" height="52" rx="8" fill="#EFF6FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="654" y="548" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">C1 Custom Home Install Repeat-Visit Cut</text>
+    <text x="1106" y="555" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#2563EB">-88.72%</text>
+    <text x="654" y="567" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#475569">Site revisit rate cut 34.27% (771) -&amp;gt; 3.87% (87) via OBJ-10/OBJ-32 pre-packed dossiers</text>
+    <rect x="640" y="588" width="480" height="52" rx="8" fill="#EEF2FF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="654" y="608" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Combined Field-Service Repeat-Visit Cut (C1+C2)</text>
+    <text x="1106" y="615" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#4F46E5">-92.74%</text>
+    <text x="654" y="627" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#475569">Across 4,500 field orders: 1,598 Relay / 1,062 Portal -&amp;gt; 116 NexusClaw (2.58%)</text>
+
+  <rect x="40" y="678" width="1100" height="50" rx="8" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="58" y="699" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Honest C2 Physical Dispatch Reserve: 34.09% of C2 Tickets (767 Cases) Still Dispatch Human Technicians</text>
+  <text x="58" y="717" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#0F172A">Includes all 317 irreducible structural/recall/dispute cases (100% human-dispatched) + minor hardware swaps + low-confidence video escalations, all carrying pre-packed exact part/diagram dossiers.</text>
+</svg>

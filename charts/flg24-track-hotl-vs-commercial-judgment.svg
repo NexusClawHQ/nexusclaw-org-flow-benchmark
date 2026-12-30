@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780">
+  <rect x="0" y="0" width="1180" height="780" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="1148" height="748" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="42" y="52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">FLG-24: HOTL Green-Lane Action Briefs vs. Irreducible Commercial Judgment Boundary</text>
+  <text x="42" y="75" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569">Track-by-Track Routing Split Across 9,000 Signals | Backed by 7,805 Rollback Snapshots &amp; 18,000 SHA-256 Action Lineage Rows</text>
+
+  <!-- Top Track Breakdown Panel -->
+  <rect x="40" y="96" width="1100" height="286" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="64" y="124" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Track-by-Track HOTL Autonomous Action Briefs vs. Exception-Only HITL (n=2,250 / track)</text>
+
+  <rect x="64" y="138" width="13" height="13" rx="3" fill="#0F766E"/>
+  <text x="83" y="149" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">HOTL Green-Lane OBJ-53 Action Briefs (86.72%, 18.3 min card dispatch)</text>
+  <rect x="558" y="138" width="13" height="13" rx="3" fill="#4F46E5"/>
+  <text x="577" y="149" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Dual-Control HITL (1.12%)</text>
+  <rect x="756" y="138" width="13" height="13" rx="3" fill="#BE123C"/>
+  <text x="775" y="149" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Irreducible Commercial Judgment (12.16%, 100% HITL)</text>
+
+  
+    <text x="64" y="183" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">D1 Medical Regional Quota &amp; Tender Drift</text>
+    <text x="64" y="196" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">Leading Medical Device (OBJ-49/53)</text>
+
+    <rect x="334" y="173" width="440.6" height="21" rx="3" fill="#0F766E"/>
+    <text x="554.3" y="187" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">HOTL Green-Lane: 85.38% (1,921)</text>
+
+    <rect x="774.6" y="173" width="7.8" height="21" fill="#4F46E5"/>
+    <rect x="782.4" y="173" width="67.6" height="21" rx="3" fill="#BE123C"/>
+    <text x="816.2" y="187" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">13.1%</text>
+
+    <text x="864" y="187" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.3" fill="#0F172A">Mean <tspan font-weight="700" fill="#0F766E">4.27h</tspan> | Adopt <tspan font-weight="700" fill="#2563EB">92.2%</tspan> | <tspan font-weight="700" fill="#BE123C">100% Esc.</tspan></text>
+    <text x="64" y="223" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">D2 Distributor Stockout &amp; Churn Risk</text>
+    <text x="64" y="236" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">Channel DMS Sell-Out (OBJ-51/54)</text>
+
+    <rect x="334" y="213" width="455.0" height="21" rx="3" fill="#0F766E"/>
+    <text x="561.5" y="227" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">HOTL Green-Lane: 88.18% (1,984)</text>
+
+    <rect x="789.0" y="213" width="4.0" height="21" fill="#4F46E5"/>
+    <rect x="793.0" y="213" width="57.0" height="21" rx="3" fill="#BE123C"/>
+    <text x="821.5" y="227" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">11.1%</text>
+
+    <text x="864" y="227" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.3" fill="#0F172A">Mean <tspan font-weight="700" fill="#0F766E">3.46h</tspan> | Adopt <tspan font-weight="700" fill="#2563EB">91.2%</tspan> | <tspan font-weight="700" fill="#BE123C">100% Esc.</tspan></text>
+    <text x="64" y="263" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">D3 Multi-Region Store Conversion Drop</text>
+    <text x="64" y="276" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">Leading Custom Home (OBJ-50/53)</text>
+
+    <rect x="334" y="253" width="452.2" height="21" rx="3" fill="#0F766E"/>
+    <text x="560.1" y="267" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">HOTL Green-Lane: 87.64% (1,972)</text>
+
+    <rect x="786.2" y="253" width="6.2" height="21" fill="#4F46E5"/>
+    <rect x="792.4" y="253" width="57.6" height="21" rx="3" fill="#BE123C"/>
+    <text x="821.2" y="267" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">11.2%</text>
+
+    <text x="864" y="267" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.3" fill="#0F172A">Mean <tspan font-weight="700" fill="#0F766E">4.05h</tspan> | Adopt <tspan font-weight="700" fill="#2563EB">90.9%</tspan> | <tspan font-weight="700" fill="#BE123C">100% Esc.</tspan></text>
+    <text x="64" y="303" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">D4 Multi-Plant BOM &amp; Margin Variance</text>
+    <text x="64" y="316" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">Manufacturing Margin (OBJ-52/55)</text>
+
+    <rect x="334" y="293" width="442.2" height="21" rx="3" fill="#0F766E"/>
+    <text x="555.1" y="307" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">HOTL Green-Lane: 85.69% (1,928)</text>
+
+    <rect x="776.2" y="293" width="5.3" height="21" fill="#4F46E5"/>
+    <rect x="781.4" y="293" width="68.6" height="21" rx="3" fill="#BE123C"/>
+    <text x="815.7" y="307" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">13.3%</text>
+
+    <text x="864" y="307" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.3" fill="#0F172A">Mean <tspan font-weight="700" fill="#0F766E">3.68h</tspan> | Adopt <tspan font-weight="700" fill="#2563EB">92.1%</tspan> | <tspan font-weight="700" fill="#BE123C">100% Esc.</tspan></text>
+      <rect x="52" y="326" width="1076" height="34" rx="6" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="0.9"/>
+    <text x="64" y="343" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0F172A">OVERALL (9,000 Commercial Signals)</text>
+    <text x="64" y="356" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">4 Tracks x 6 Sales Regions (OBJ-49..56)</text>
+
+    <rect x="334" y="333" width="447.5" height="21" rx="3" fill="#0F766E"/>
+    <text x="557.7" y="347" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">HOTL Green-Lane: 86.72% (7,805)</text>
+
+    <rect x="781.5" y="333" width="5.8" height="21" fill="#4F46E5"/>
+    <rect x="787.3" y="333" width="62.7" height="21" rx="3" fill="#BE123C"/>
+    <text x="818.6" y="347" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">12.2%</text>
+
+    <text x="864" y="347" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.3" fill="#0F172A">Mean <tspan font-weight="700" fill="#0F766E">3.86h</tspan> | Adopt <tspan font-weight="700" fill="#2563EB">91.6%</tspan> | <tspan font-weight="700" fill="#BE123C">100% Esc.</tspan></text>
+
+  <!-- Bottom Irreducible Commercial-Judgment Audit Panel -->
+  <rect x="40" y="402" width="1100" height="340" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="58" y="430" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">Honest Irreducible Commercial-Judgment Boundary Audit: 1,094 of 9,000 Signals (12.16%)</text>
+  <text x="58" y="450" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#475569">Plus 101 dual-control policy exceptions = 1,195 total Exception-Only HITL cases (13.28%). Zero unauthorized auto-dispatches (0).</text>
+  <line x1="58" y1="466" x2="1120" y2="466" stroke="#CBD5E1" stroke-width="1"/>
+
+  
+    <text x="58" y="499" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Strategic Tender Pricing Exception (VP Commercial)</text>
+    <rect x="414" y="486" width="194.6" height="18" rx="4" fill="#BE123C"/>
+    <text x="616.6" y="499" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#BE123C">315 (3.50%)</text>
+    <text x="742" y="499" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">Escalated: <tspan font-weight="700" fill="#0F766E">100%</tspan> (0 auto)</text>
+    <text x="1120" y="499" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">Med: 115.9h BI / 45.1h SQL -&gt; <tspan font-weight="700" fill="#0F766E">7.85h</tspan> HITL</text>
+    <text x="58" y="539" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Key Account Renegotiation (Regional Commercial Dir.)</text>
+    <rect x="414" y="526" width="162.4" height="18" rx="4" fill="#BE123C"/>
+    <text x="584.4" y="539" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#BE123C">263 (2.92%)</text>
+    <text x="742" y="539" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">Escalated: <tspan font-weight="700" fill="#0F766E">100%</tspan> (0 auto)</text>
+    <text x="1120" y="539" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">Med: 115.2h BI / 43.3h SQL -&gt; <tspan font-weight="700" fill="#0F766E">9.71h</tspan> HITL</text>
+    <text x="58" y="579" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">New Product Launch Reallocation (BU General Mgr)</text>
+    <rect x="414" y="566" width="131.6" height="18" rx="4" fill="#BE123C"/>
+    <text x="553.6" y="579" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#BE123C">213 (2.37%)</text>
+    <text x="742" y="579" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">Escalated: <tspan font-weight="700" fill="#0F766E">100%</tspan> (0 auto)</text>
+    <text x="1120" y="579" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">Med: 119.0h BI / 44.4h SQL -&gt; <tspan font-weight="700" fill="#0F766E">9.95h</tspan> HITL</text>
+    <text x="58" y="619" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Cross-Region Channel Conflict (Channel VP)</text>
+    <rect x="414" y="606" width="102.5" height="18" rx="4" fill="#BE123C"/>
+    <text x="524.5" y="619" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#BE123C">166 (1.84%)</text>
+    <text x="742" y="619" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">Escalated: <tspan font-weight="700" fill="#0F766E">100%</tspan> (0 auto)</text>
+    <text x="1120" y="619" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">Med: 118.8h BI / 45.3h SQL -&gt; <tspan font-weight="700" fill="#0F766E">8.44h</tspan> HITL</text>
+    <text x="58" y="659" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Unbudgeted Margin Subsidy Waiver (CFO Office)</text>
+    <rect x="414" y="646" width="84.6" height="18" rx="4" fill="#BE123C"/>
+    <text x="506.6" y="659" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#BE123C">137 (1.52%)</text>
+    <text x="742" y="659" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#475569">Escalated: <tspan font-weight="700" fill="#0F766E">100%</tspan> (0 auto)</text>
+    <text x="1120" y="659" text-anchor="end" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">Med: 123.3h BI / 44.5h SQL -&gt; <tspan font-weight="700" fill="#0F766E">4.30h</tspan> HITL</text>
+
+  <rect x="58" y="694" width="1062" height="34" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="715" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#0F172A">HOTL Green-Lane (7,805 / 86.72%): <tspan font-weight="700" fill="#0F766E">18.29 min card dispatch / 1.27h total median</tspan> | Irreducible Judgment (1,094 / 12.16%): <tspan font-weight="700" fill="#BE123C">6.88h HITL median</tspan> (vs 116.99h BI / 44.48h SQL).</text>
+</svg>
