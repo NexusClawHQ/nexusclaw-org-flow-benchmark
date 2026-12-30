@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="740" viewBox="0 0 1160 740">
+  <title>FLG-21: End-to-End Organizational Workflow Cycle Time Compression (O1-O5)</title>
+  <desc>5,000 Deterministic Multi-Department Workflows (seed=2026122911) | Synthetic Discrete-Event Queueing Benchmark (All Human Pools Strictly Stable). Compares median and p95 cycle hours and compression multipliers for Human Relay, Individual Copilot Silo, and the NexusClaw AI-Native Org OS across tracks O1-O5.</desc>
   <rect x="0" y="0" width="1160" height="740" fill="#FFFFFF"/>
   <rect x="16" y="16" width="1128" height="708" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 

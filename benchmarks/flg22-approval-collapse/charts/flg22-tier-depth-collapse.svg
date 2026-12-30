@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+  <title>FLG-22: Multi-Tier Approval Queue Collapse Across 1 / 2 / 3 / 5 Serial Tiers</title>
+  <desc>6,000 Deterministic Approval Requests x 3 Operating Models = 18,000 Runs (seed=2026123022) | Synthetic Reproducible Queueing Benchmark. Compares approval lead times across serial tier depths for the three approval operating models.</desc>
   <rect x="0" y="0" width="1180" height="760" fill="#FFFFFF"/>
   <rect x="16" y="16" width="1148" height="728" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 

@@ -43,6 +43,10 @@ function esc(s) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 }
+function chartA11y(title, desc) {
+  return `<title>${esc(title)}</title>\n  <desc>${esc(desc)}</desc>`;
+}
+
 
 const C = {
   bg: '#FFFFFF',
@@ -204,6 +208,7 @@ function buildTierDepthCollapseSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-22: Multi-Tier Approval Queue Collapse Across 1 / 2 / 3 / 5 Serial Tiers`, `6,000 Deterministic Approval Requests x 3 Operating Models = 18,000 Runs (seed=2026123022) | Synthetic Reproducible Queueing Benchmark. Compares approval lead times across serial tier depths for the three approval operating models.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
@@ -425,6 +430,7 @@ function buildRubberStampAndSpanSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-22: Manager Inbox Fatigue, Rubber-Stamping Error & Effective Span-of-Control`, `Why the 1.35x Copilot Draft Surge Amplifies Approval Errors to 17.42% (27.27% at Tier 5) While HOTL Exception Governance Expands Span to 3.80x. Plots inbox volume, rubber-stamp error rates by tier, and effective span of control.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
@@ -564,6 +570,7 @@ function buildGreenLaneVsExceptionHitlSvg() {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${chartA11y(`FLG-22: HOTL Green-Lane Auto-Clear vs. Exception-Only HITL & Irreducible Judgment`, `Track-by-Track Routing Split Across 6,000 Requests | Backed by 5,136 Rollback Snapshots and 12,017 Verified SHA-256 Lineage Rows. Shows green-lane auto-clear rates and exception-only human review splits by track.`)}
   <rect x="0" y="0" width="${W}" height="${H}" fill="${C.bg}"/>
   <rect x="16" y="16" width="${W - 32}" height="${H - 32}" rx="12" fill="${C.bg}" stroke="${C.border}" stroke-width="1"/>
 
