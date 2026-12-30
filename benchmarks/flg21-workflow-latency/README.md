@@ -80,6 +80,16 @@ Every run executes inside a real zero-dependency `node:sqlite` (`DatabaseSync`) 
 npm run all
 ```
 
+To paste a summary into a Markdown document, run this from the FLG-21 directory:
+
+```bash
+node scripts/run-org-benchmark.mjs --markdown
+```
+
+This reads the saved `results/flg21-org-benchmark-results.json` and prints one row per model.
+The columns use the original overall metric names and units. No corpus generation or simulation
+is needed, and the command does not overwrite the results.
+
 Individual commands:
 - `npm run gen` — Regenerate `corpus/org-workflows-5000.jsonl` and `corpus/corpus-manifest.json`
 - `npm run bench` — Run `15,000` simulations and output `results/*.json` & `results/track-metrics.csv`

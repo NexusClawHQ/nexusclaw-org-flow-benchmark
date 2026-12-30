@@ -112,7 +112,25 @@ export function executeAndPersistBenchmark() {
   return { mainResults, humanJudgmentBoundaryAudit };
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+function printMarkdown(results) {
+  const metrics = [
+    'workflowCount', 'medianCycleHours', 'p95CycleHours',
+    'meanActiveWorkHours', 'humanWaitSharePct', 'escalatedToHumanCount'
+  ];
+  const row = cells => `| ${cells.join(' | ')} |`;
+  console.log(`FLG-21 compares workflow latency in a synthetic discrete-event simulation (seed=${results.seed}). These are not observed production times.\n`);
+  console.log(row(['model', ...metrics]));
+  console.log(row(['---', ...metrics.map(() => '---:')]));
+  for (const [model, { overall }] of Object.entries(results.systems)) {
+    console.log(row([model, ...metrics.map(metric => overall[metric])]));
+  }
+}
+
+function main() {
+  if (process.argv.includes('--markdown')) {
+    printMarkdown(JSON.parse(fs.readFileSync(RESULTS_JSON, 'utf8')));
+    return;
+  }
   const { mainResults, humanJudgmentBoundaryAudit } = executeAndPersistBenchmark();
   const h = mainResults.systems.human_relay_oa_chat.overall;
   const c = mainResults.systems.individual_copilot_silo.overall;
@@ -128,4 +146,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   console.log(`[FLG-21] O4 Copilot Paradox Confirmed: ${mainResults.copilot_paradox_diagnostic.paradoxEmpiricallyConfirmed} | Active: ${mainResults.copilot_paradox_diagnostic.humanRelayMeanActiveHours}h -> ${mainResults.copilot_paradox_diagnostic.copilotMeanActiveHours}h (-${mainResults.copilot_paradox_diagnostic.localDraftingActiveReductionPct}%) | QueueContention: ${mainResults.copilot_paradox_diagnostic.humanRelayQueueContentionHours}h -> ${mainResults.copilot_paradox_diagnostic.copilotQueueContentionHours}h (+${mainResults.copilot_paradox_diagnostic.copilotQueueContentionIncreasePct}%) | MedianCycle: ${mainResults.copilot_paradox_diagnostic.humanRelayMedianCycleHours}h -> ${mainResults.copilot_paradox_diagnostic.copilotMedianCycleHours}h`);
   console.log(`[FLG-21] SQLite Audit: ${mainResults.sqlite_object_ledger_audit.rowCounts.business_objects} objects, ${mainResults.sqlite_object_ledger_audit.rowCounts.workflow_executions} executions, ${mainResults.sqlite_object_ledger_audit.lineageChainVerification.entriesVerified} SHA-256 lineage rows (verified=${mainResults.sqlite_object_ledger_audit.lineageChainVerification.verified}), O2 cross-region probes blocked=${mainResults.sqlite_object_ledger_audit.o2RegionalIsolationAudit.crossRegionProbesBlocked}, leakages=${mainResults.sqlite_object_ledger_audit.o2RegionalIsolationAudit.crossRegionLeakages}`);
   console.log(`[FLG-21] Human-Judgment Boundary Audit: ${humanJudgmentBoundaryAudit.totalIrreducibleHumanJudgmentCases} cases (${humanJudgmentBoundaryAudit.irreducibleHumanJudgmentSharePct}%), escalation compliance=${humanJudgmentBoundaryAudit.escalationComplianceRatePct}%`);
+}
+
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main();
 }

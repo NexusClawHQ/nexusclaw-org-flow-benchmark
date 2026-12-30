@@ -161,6 +161,30 @@ test('T08: Exact additive cycle-time conservation across all models and tracks',
   }
 });
 
+
+test('Markdown summary uses saved overall metrics without rerunning the benchmark', () => {
+  const file = path.join(ROOT, 'results', 'flg21-org-benchmark-results.json');
+  const before = fs.readFileSync(file, 'utf8');
+  const output = execFileSync(process.execPath, [
+    path.join(ROOT, 'scripts', 'run-org-benchmark.mjs'), '--markdown'
+  ], { encoding: 'utf8' });
+  assert.equal(fs.readFileSync(file, 'utf8'), before);
+  const [summary, blank, header, divider, ...rows] = output.trim().split(/\r?\n/);
+  assert.match(summary, /synthetic discrete-event simulation/);
+  assert.ok(summary.includes(`seed=${RESULTS.seed}`));
+  assert.equal(blank, '');
+  const cells = line => line.split('|').slice(1, -1).map(cell => cell.trim());
+  const metrics = [
+    'workflowCount', 'medianCycleHours', 'p95CycleHours',
+    'meanActiveWorkHours', 'humanWaitSharePct', 'escalatedToHumanCount'
+  ];
+  assert.deepEqual(cells(header), ['model', ...metrics]);
+  assert.deepEqual(cells(divider), ['---', ...metrics.map(() => '---:')]);
+  assert.deepEqual(rows.map(cells), Object.entries(RESULTS.systems).map(([name, { overall }]) =>
+    [name, ...metrics.map(metric => String(overall[metric]))]
+  ));
+});
+
 test('T09: NexusClaw compresses end-to-end cycle time substantially vs both Human Relay and Individual Copilot', () => {
   const nOverall = RESULTS.systems.nexusclaw_ai_native_org_os.overall;
   assert.ok(nOverall.cycleCompressionVsHumanRelayX >= 25, `Expected >=25x median vs Human, got ${nOverall.cycleCompressionVsHumanRelayX}`);
