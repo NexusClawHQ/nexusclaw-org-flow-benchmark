@@ -71,6 +71,32 @@ Individual commands:
 
 ---
 
+## Extended Horizon Sensitivity
+
+For an in-memory sensitivity sample (36 to 84 whole months), use the
+same seeded lifecycle generator and single-lifecycle simulator. For example,
+from this directory:
+
+```js
+import { generateLifecycleCorpus, SEED } from './scripts/generate-lifecycles.mjs';
+import { ARCHITECTURES, simulateLifecycle } from './src/memory-simulator.mjs';
+
+const sample = generateLifecycleCorpus(SEED, { horizonMonths: 60, lifecyclesPerTrack: 30 });
+const runs = sample.flatMap(lifecycle =>
+  ARCHITECTURES.map(architecture => simulateLifecycle(lifecycle, architecture)));
+console.log(runs[0].retainedContextFidelity60mPct, runs[0].monthlyCurve.length);
+```
+
+The sample contains 120 lifecycles balanced across tracks and turnover cohorts.
+Curves contain months 0 through the requested horizon; final fidelity and
+evaporation field names reflect that horizon. The fixed 36-month corpus,
+charts, published aggregate reports, SQLite ledger, and calibrated baseline
+parameters remain unchanged by this in-memory mode. The extended run is an
+exploratory retention sensitivity sample, not a paired continuation of the
+canonical rows: the changed horizon changes the seeded random draw sequence.
+Only retention is evaluated here; cost, annual workload, and ROI metrics are
+not calibrated for extended horizons.
+
 ## Repository Structure
 
 ```text

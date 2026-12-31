@@ -18,7 +18,7 @@ import {
   TURNOVER_COHORTS
 } from '../scripts/generate-lifecycles.mjs';
 import { loadCorpus } from '../scripts/run-flg23-benchmark.mjs';
-import { ARCHITECTURES, runFullMemoryBenchmark } from '../src/memory-simulator.mjs';
+import { ARCHITECTURES, runFullMemoryBenchmark, simulateLifecycle } from '../src/memory-simulator.mjs';
 import { SqliteMemoryLedger } from '../src/sqlite-memory-ledger.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -531,4 +531,57 @@ test('T28: Compliance scan — ZERO AI-slop cliches across all deliverables', ()
       assert.equal(re.test(text), false, `AI-slop phrase matched in ${rel}: ${re}`);
     }
   }
+});
+
+test('Extended 60-month sensitivity preserves stratification, seeded output and retention ordering', () => {
+  const options = { horizonMonths: 60, lifecyclesPerTrack: 30 };
+  const sample = generateLifecycleCorpus(SEED, options);
+  assert.equal(sample.length, 120);
+  assert.deepEqual(sample, generateLifecycleCorpus(SEED, options));
+  assert.ok(sample.some(lc => lc.turnoverEvents.some(ev => ev.month > 36)));
+  for (const track of TRACKS) {
+    for (const cohort of TURNOVER_COHORTS) {
+      assert.equal(sample.filter(lc => lc.track === track && lc.annualTurnoverPct === cohort).length, 10);
+    }
+  }
+  for (const lc of sample) {
+    assert.equal(lc.horizonMonths, 60);
+    assert.ok(lc.turnoverEvents.every(ev => ev.month >= 1 && ev.month < 60));
+  }
+
+  const curves = ARCHITECTURES.map(arch => {
+    const runs = sample.map(lc => simulateLifecycle(lc, arch));
+    assert.deepEqual(runs, sample.map(lc => simulateLifecycle(lc, arch)));
+    for (const run of runs) {
+      assert.equal(run.monthlyCurve.length, 61);
+      assert.equal(run.monthlyCurve[0], 100);
+      assert.ok(run.monthlyCurve.every(value => Number.isFinite(value) && value >= 0 && value <= 100));
+      assert.equal(run.retainedContextFidelity60mPct, Math.round(run.monthlyCurve[60] * 100) / 100);
+      assert.equal(run.retainedContextFidelity36mPct, undefined);
+    }
+    const means = TURNOVER_COHORTS.map(cohort => {
+      const slice = runs.filter(run => run.annualTurnoverPct === cohort);
+      return slice.reduce((sum, run) => sum + run.retainedContextFidelity60mPct, 0) / slice.length;
+    });
+    assert.ok(means[0] > means[1] && means[1] > means[2], arch);
+    return Array.from({ length: 61 }, (_, month) =>
+      runs.reduce((sum, run) => sum + run.monthlyCurve[month], 0) / runs.length);
+  });
+  for (let month = 1; month <= 60; month++) {
+    assert.ok(curves[2][month] > curves[1][month] && curves[1][month] > curves[0][month]);
+    for (const curve of curves) assert.ok(curve[month] <= curve[month - 1] + 0.05);
+  }
+});
+
+test('Extended horizons reject invalid sizes and cannot overwrite 36-month report metrics', () => {
+  for (const horizonMonths of [0, 35, 36.5, 85, Infinity, '60', null]) {
+    assert.throws(() => generateLifecycleCorpus(SEED, { horizonMonths }), RangeError);
+  }
+  for (const lifecyclesPerTrack of [0, -3, 10, 2.5, '30']) {
+    assert.throws(() => generateLifecycleCorpus(SEED, { lifecyclesPerTrack }), RangeError);
+  }
+  const [lc] = generateLifecycleCorpus(SEED, { horizonMonths: 84, lifecyclesPerTrack: 3 });
+  assert.equal(simulateLifecycle(lc, ARCHITECTURES[0]).monthlyCurve.length, 85);
+  assert.throws(() => simulateLifecycle(lc, ARCHITECTURES[0], {}), RangeError);
+  assert.throws(() => runFullMemoryBenchmark([lc]), RangeError);
 });
