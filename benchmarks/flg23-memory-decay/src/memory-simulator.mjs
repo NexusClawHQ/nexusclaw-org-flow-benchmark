@@ -18,7 +18,8 @@ import {
   SEED,
   TACIT_BOUNDARY_CLASSES,
   TRACKS,
-  TURNOVER_COHORTS
+  TURNOVER_COHORTS,
+  validateHorizonMonths
 } from '../scripts/generate-lifecycles.mjs';
 import { SqliteMemoryLedger } from './sqlite-memory-ledger.mjs';
 
@@ -61,9 +62,14 @@ function quantile(sorted, q) {
 }
 
 /**
- * Simulates a single 36-month lifecycle under one organizational memory architecture.
+ * Simulates a single lifecycle over its specified horizon under one organizational memory architecture.
  */
 export function simulateLifecycle(lc, architecture, ledger = null) {
+  const horizonMonths = lc.horizonMonths ?? HORIZON_MONTHS;
+  validateHorizonMonths(horizonMonths);
+  if (ledger && horizonMonths !== HORIZON_MONTHS) {
+    throw new RangeError('The published SQLite ledger supports only 36-month lifecycles');
+  }
   const simSeed = (SEED ^ fnv1a32(`${lc.lifecycleId}:${architecture}`)) >>> 0;
   const rng = createPrng(simSeed);
 
@@ -75,7 +81,7 @@ export function simulateLifecycle(lc, architecture, ledger = null) {
   const tacitWeight = lc.irreducibleTacitHumanBoundary ? lc.tacitContextSharePct / 100 : 0;
   const turnoverStressIndex = (lc.annualTurnoverPct - 15) / 20; // 0.0 at 15%, 0.5 at 25%, 1.0 at 35%
 
-  // Map role transitions and turnover events by month (0..36)
+  // Map role transitions and turnover events by month
   const transitionsByMonth = new Map();
   for (const tr of lc.roleTransitions) {
     if (!transitionsByMonth.has(tr.startMonth)) transitionsByMonth.set(tr.startMonth, []);
@@ -91,7 +97,7 @@ export function simulateLifecycle(lc, architecture, ledger = null) {
   // Initial state at month 0
   let structuredFidelity = 100.0;
   let tacitFidelity = 100.0;
-  const monthlyCurve = new Float64Array(HORIZON_MONTHS + 1);
+  const monthlyCurve = new Float64Array(horizonMonths + 1);
   monthlyCurve[0] = 100.0;
 
   // Record initial Month-0 genesis object snapshot in SQLite for NexusClaw
@@ -124,9 +130,9 @@ export function simulateLifecycle(lc, architecture, ledger = null) {
   const crmArchivalFloor = 28.0;
 
   // Choose an off-channel verbal drift month if flagged (~1.8% of lifecycles)
-  const offChannelMonth = lc.externalOffChannelVerbalChange ? (6 + Math.floor(rng() * 26)) : -1;
+  const offChannelMonth = lc.externalOffChannelVerbalChange ? (6 + Math.floor(rng() * (horizonMonths - 10))) : -1;
 
-  for (let m = 1; m <= HORIZON_MONTHS; m++) {
+  for (let m = 1; m <= horizonMonths; m++) {
     // 1. Passive monthly decay (chat scroll-off, file expiry, CRM form-filling fatigue)
     if (isIm) {
       // IM scroll-off + periodic attachment expiry erode operational context above static invoice floor
@@ -147,7 +153,7 @@ export function simulateLifecycle(lc, architecture, ledger = null) {
         // Unlogged external verbal customer change outside all digital channels
         structuredFidelity *= (1 - (0.055 + rng() * 0.04));
       }
-      // Subtle natural tacit drift over long 36m horizon unless refreshed
+      // Subtle natural tacit drift over the horizon unless refreshed
       if (lc.irreducibleTacitHumanBoundary) {
         tacitFidelity *= 0.998;
       }
@@ -283,7 +289,7 @@ export function simulateLifecycle(lc, architecture, ledger = null) {
   }
 
   const finalStructuredFidelity = clamp(structuredFidelity, 0, 100);
-  const finalTotalFidelity = monthlyCurve[HORIZON_MONTHS];
+  const finalTotalFidelity = monthlyCurve[horizonMonths];
   const cumulativeEvaporation = Math.max(0, 100 - finalTotalFidelity);
   const meanHandoverEvaporationPct = handoverEvapCount > 0 ? handoverEvapSum / handoverEvapCount : 0;
   const stallHoursPerTurnoverEvent = lc.turnoverEventsCount > 0 ? totalStallHours / lc.turnoverEventsCount : null;
@@ -389,9 +395,9 @@ export function simulateLifecycle(lc, architecture, ledger = null) {
     lifecycleValueUsd: lc.lifecycleValueUsd,
     irreducibleTacitHumanBoundary: lc.irreducibleTacitHumanBoundary,
     tacitBoundaryClass: lc.tacitBoundaryClass,
-    retainedContextFidelity36mPct: round2(finalTotalFidelity),
-    structuredFidelity36mPct: round2(finalStructuredFidelity),
-    cumulativeEvaporation36mPct: round2(cumulativeEvaporation),
+    [`retainedContextFidelity${horizonMonths}mPct`]: round2(finalTotalFidelity),
+    [`structuredFidelity${horizonMonths}mPct`]: round2(finalStructuredFidelity),
+    [`cumulativeEvaporation${horizonMonths}mPct`]: round2(cumulativeEvaporation),
     meanHandoverEvaporationPct: round2(meanHandoverEvaporationPct),
     handoverEvapEventCount: handoverEvapCount,
     handoverEvapEventSum: handoverEvapSum,
@@ -508,6 +514,10 @@ function summarizeSlice(records, baseImSlice = null, baseCrmSlice = null) {
 }
 
 export function runFullMemoryBenchmark(lifecycles, dbPath = ':memory:') {
+  // Published reports and SQLite schema use fixed 36-month metric names.
+  if (lifecycles.some(lc => (lc.horizonMonths ?? HORIZON_MONTHS) !== HORIZON_MONTHS)) {
+    throw new RangeError('Use simulateLifecycle for extended horizon sensitivity runs');
+  }
   const startWallMs = performance.now();
   const ledger = new SqliteMemoryLedger(dbPath);
   ledger.beginTransaction();

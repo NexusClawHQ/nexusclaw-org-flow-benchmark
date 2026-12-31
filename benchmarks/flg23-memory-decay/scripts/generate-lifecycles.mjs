@@ -29,6 +29,12 @@ export const HORIZON_MONTHS = 36;
 export const LIFECYCLES_PER_TRACK = 1200;
 export const TOTAL_LIFECYCLES = 4800;
 
+export function validateHorizonMonths(horizonMonths) {
+  if (!Number.isInteger(horizonMonths) || horizonMonths < HORIZON_MONTHS || horizonMonths > 84) {
+    throw new RangeError('horizonMonths must be an integer from 36 to 84');
+  }
+}
+
 export const TRACKS = [
   'M1_CUSTOM_HOME_LIFECYCLE',
   'M2_MEDICAL_REGIONAL_ACCOUNT',
@@ -320,17 +326,17 @@ const TRACK_CONFIGS = {
 };
 
 /**
- * Generates deterministic employee turnover events across months 1..35
+ * Generates deterministic employee turnover events across months 1..horizonMonths-1
  * under the specified annual turnover cohort (15%, 25%, or 35%).
  */
-function sampleTurnoverEvents(rng, annualTurnoverPct, cfg) {
+function sampleTurnoverEvents(rng, annualTurnoverPct, cfg, horizonMonths) {
   const annualRate = annualTurnoverPct / 100;
   // Monthly hazard per exposed owner seat; combined across concurrent/sequential role seats touching this lifecycle
   const perSeatMonthlyHazard = 1 - Math.pow(1 - annualRate, 1 / 12);
   const monthlyEventProb = Math.min(0.45, 1 - Math.pow(1 - perSeatMonthlyHazard, cfg.seatExposureMultiplier));
 
   const events = [];
-  for (let m = 1; m <= HORIZON_MONTHS - 1; m++) {
+  for (let m = 1; m < horizonMonths; m++) {
     if (rng() < monthlyEventProb) {
       // Pick which active role at month m experiences departure/reassignment
       const activeRoles = cfg.roleChain.filter(r => r.startMonth <= m);
@@ -363,7 +369,7 @@ function sampleTurnoverEvents(rng, annualTurnoverPct, cfg) {
   return events;
 }
 
-function generateTrackLifecycle(rng, trackId, indexInTrack, numericId, annualTurnoverPct) {
+function generateTrackLifecycle(rng, trackId, indexInTrack, numericId, annualTurnoverPct, horizonMonths) {
   const cfg = TRACK_CONFIGS[trackId];
   const lifecycleId = `${cfg.prefix}-${String(indexInTrack + 1).padStart(4, '0')}`;
   const objectId = `OBJ-${cfg.prefix}-${String(indexInTrack + 1).padStart(5, '0')}`;
@@ -373,7 +379,7 @@ function generateTrackLifecycle(rng, trackId, indexInTrack, numericId, annualTur
   const otherRegions = REGIONS.filter(r => r !== region);
 
   const tacitClass = rng() < cfg.tacitProb ? pickWeighted(rng, cfg.tacitWeights) : null;
-  const turnoverEvents = sampleTurnoverEvents(rng, annualTurnoverPct, cfg);
+  const turnoverEvents = sampleTurnoverEvents(rng, annualTurnoverPct, cfg, horizonMonths);
 
   // Simulate realistic off-channel external verbal remark outside digital systems (~1.8%)
   const externalOffChannelVerbalChange = rng() < 0.018;
@@ -391,7 +397,7 @@ function generateTrackLifecycle(rng, trackId, indexInTrack, numericId, annualTur
     objectId,
     track: trackId,
     enterpriseArchetype: cfg.enterpriseArchetype,
-    horizonMonths: HORIZON_MONTHS,
+    horizonMonths,
     annualTurnoverPct,
     region,
     authorizedRegion: region,
@@ -429,19 +435,28 @@ function generateTrackLifecycle(rng, trackId, indexInTrack, numericId, annualTur
   };
 }
 
-export function generateLifecycleCorpus(seed = SEED) {
+// Generate an in-memory sensitivity corpus without replacing the canonical files.
+export function generateLifecycleCorpus(seed = SEED, {
+  horizonMonths = HORIZON_MONTHS,
+  lifecyclesPerTrack = LIFECYCLES_PER_TRACK
+} = {}) {
+  validateHorizonMonths(horizonMonths);
+  if (!Number.isSafeInteger(lifecyclesPerTrack) || lifecyclesPerTrack <= 0 ||
+      lifecyclesPerTrack % TURNOVER_COHORTS.length !== 0) {
+    throw new RangeError('lifecyclesPerTrack must be a positive multiple of the cohort count');
+  }
   const rng = createPrng(seed);
   const lifecycles = [];
   let numericId = 1;
 
-  // Stratify each track evenly across the 3 turnover cohorts (400 per cohort per track)
-  const perCohortPerTrack = LIFECYCLES_PER_TRACK / TURNOVER_COHORTS.length;
+  // Stratify each track evenly across turnover cohorts.
+  const perCohortPerTrack = lifecyclesPerTrack / TURNOVER_COHORTS.length;
 
   for (const trackId of TRACKS) {
     let idxInTrack = 0;
     for (const turnoverPct of TURNOVER_COHORTS) {
       for (let c = 0; c < perCohortPerTrack; c++) {
-        lifecycles.push(generateTrackLifecycle(rng, trackId, idxInTrack++, numericId++, turnoverPct));
+        lifecycles.push(generateTrackLifecycle(rng, trackId, idxInTrack++, numericId++, turnoverPct, horizonMonths));
       }
     }
   }
